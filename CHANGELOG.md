@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.5.0](https://github.com/4242labs/tron/compare/v0.4.4...v0.5.0) (2026-11-30)
+
+
+### Features
+
+* **144-01 T3:** extend mergify-config ([a7c29e9](https://github.com/4242labs/tron/commit/a7c29e9d6ca64f641c1e20436a3598e93ca5a6ce))
+* **144-01 T3:** extend mergify-config ([3373f8c](https://github.com/4242labs/tron/commit/3373f8c6d6e6aad6337bdee6e0e591dc799d68a5))
+* add TRON Discord messaging ([96ec25a](https://github.com/4242labs/tron/commit/96ec25aaef787a622f8dbaa111fa22799591af9f))
+
+
+### Bug Fixes
+
+* identify TRON Discord requests ([b73ebb0](https://github.com/4242labs/tron/commit/b73ebb0a291fac8c9c165ffaa36479fb3c494bc8))
+
 ## [0.4.4](https://github.com/4242labs/tron/compare/v0.4.3...v0.4.4) (2026-08-14)
 
 
